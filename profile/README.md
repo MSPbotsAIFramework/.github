@@ -62,9 +62,6 @@ MSPbots Connector gives your AI clients one MCP URL to reach your entire MSP sta
 - Vendor responses are scanned for prompt-injection patterns and returned as structured data. This is one layer of defense, not a guarantee against every attack.
 - Static egress IP for customer firewall and API allowlisting
 
-## Pricing
-
-**Free.**
 
 ## Open-source MCP servers
 
